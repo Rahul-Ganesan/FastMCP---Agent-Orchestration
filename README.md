@@ -1,4 +1,4 @@
-# FastMCP Agent Orchestration
+# MOSAIC -  Agent Orchestration
 
 An MCP-powered agent orchestration project that solves a practical knowledge-work problem: information and actions are spread across Notion, Word documents, and the open web, but users need one interface to query, synthesize, and update content quickly.
 
